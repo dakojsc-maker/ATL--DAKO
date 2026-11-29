@@ -1,0 +1,281 @@
+{
+ "speed": 0.95,
+ "scenes": {
+  "h": [
+   {
+    "id": "hb1",
+    "dur": 4.54,
+    "say": "Mỗi ngày, hàng hoá đi qua cảng không ngừng nghỉ: nâng hạ, xếp dỡ, vận chuyển, suốt ngày đêm.",
+    "sub": "Mỗi ngày, hàng hoá đi qua cảng không ngừng nghỉ: nâng hạ, xếp dỡ, vận chuyển, suốt ngày đêm.",
+    "speed": 0.95
+   },
+   {
+    "id": "hb2",
+    "dur": 3.1,
+    "say": "Nhưng cảng cũng là môi trường rủi ro cao, trong từng ca làm việc.",
+    "sub": "Nhưng cảng cũng là môi trường rủi ro cao, trong từng ca làm việc.",
+    "speed": 0.95
+   }
+  ],
+  "r0": [
+   {
+    "id": "r0b1",
+    "dur": 0.906,
+    "say": "Chỉ một phút lơ là.",
+    "sub": "Chỉ một phút lơ là.",
+    "speed": 1.0
+   }
+  ],
+  "r1": [
+   {
+    "id": "r1b1",
+    "dur": 2.009,
+    "say": "Rơi tải, đứt cáp khi nâng hạ hàng hoá.",
+    "sub": "Rơi tải, đứt cáp khi nâng hạ hàng hoá.",
+    "speed": 1.1
+   }
+  ],
+  "r2": [
+   {
+    "id": "r2b1",
+    "dur": 2.589,
+    "say": "Xe nâng, xe đầu kéo va chạm người đi bộ trong bãi.",
+    "sub": "Xe nâng, xe đầu kéo va chạm người đi bộ trong bãi.",
+    "speed": 1.1
+   }
+  ],
+  "r3": [
+   {
+    "id": "r3b1",
+    "dur": 2.264,
+    "say": "Ngã cao khi bảo trì cẩu, làm việc trên cao.",
+    "sub": "Ngã cao khi bảo trì cẩu, làm việc trên cao.",
+    "speed": 1.1
+   }
+  ],
+  "r4": [
+   {
+    "id": "r4b1",
+    "dur": 2.357,
+    "say": "Rơi xuống nước khi buộc dây tàu nơi mép cầu cảng.",
+    "sub": "Rơi xuống nước khi buộc dây tàu nơi mép cầu cảng.",
+    "speed": 1.1
+   }
+  ],
+  "r5": [
+   {
+    "id": "r5b1",
+    "dur": 3.053,
+    "say": "Cháy nổ kho hàng, bãi chứa, hàng nguy hiểm, bến xăng dầu.",
+    "sub": "Cháy nổ kho hàng, bãi chứa, hàng nguy hiểm, bến xăng dầu.",
+    "speed": 1.1
+   }
+  ],
+  "r6": [
+   {
+    "id": "r6b1",
+    "dur": 2.914,
+    "say": "Hoá chất, khí độc, ngạt khí trong hầm hàng, bồn chứa.",
+    "sub": "Hoá chất, khí độc, ngạt khí trong hầm hàng, bồn chứa.",
+    "speed": 1.1
+   }
+  ],
+  "rx": [
+   {
+    "id": "rxb1",
+    "dur": 5.822,
+    "say": "Luật An toàn, vệ sinh lao động yêu cầu: người lao động phải được huấn luyện khi tuyển dụng, trước khi giao việc, và định kỳ.",
+    "sub": "Luật An toàn, vệ sinh lao động yêu cầu: người lao động phải được huấn luyện khi tuyển dụng, trước khi giao việc và định kỳ.",
+    "speed": 1.0
+   },
+   {
+    "id": "rxb2",
+    "dur": 3.971,
+    "say": "Thiếu huấn luyện là vi phạm, bị xử phạt, và tăng trách nhiệm khi xảy ra tai nạn.",
+    "sub": "Thiếu huấn luyện là vi phạm, bị xử phạt và tăng trách nhiệm khi xảy ra tai nạn.",
+    "speed": 1.05
+   }
+  ],
+  "t": [
+   {
+    "id": "tb1",
+    "dur": 2.554,
+    "say": "Đa Cô, đối tác huấn luyện an toàn của doanh nghiệp cảng.",
+    "sub": "DAKO – đối tác huấn luyện an toàn của doanh nghiệp cảng.",
+    "speed": 0.88
+   }
+  ],
+  "p": [
+   {
+    "id": "pb1",
+    "dur": 7.396,
+    "say": "Công ty Cổ phần Kỹ thuật Hàng hải Đa Cô, thành lập năm hai nghìn không trăm mười sáu, có văn phòng tại Thành phố Hồ Chí Minh, Nha Trang và Hà Nội.",
+    "sub": "Công ty Cổ phần Kỹ thuật Hàng hải DAKO, thành lập năm 2016, có văn phòng tại TP. Hồ Chí Minh, Nha Trang và Hà Nội.",
+    "speed": 0.92
+   },
+   {
+    "id": "pb2",
+    "dur": 6.552,
+    "say": "Đa Cô tổ chức huấn luyện đủ sáu nhóm an toàn, vệ sinh lao động; phòng cháy chữa cháy, sơ cấp cứu, ứng phó sự cố;",
+    "sub": "DAKO tổ chức huấn luyện đủ 6 nhóm an toàn, vệ sinh lao động; PCCC, sơ cấp cứu, ứng phó sự cố;",
+    "speed": 0.92
+   },
+   {
+    "id": "pb3",
+    "dur": 5.623,
+    "say": "cùng dịch vụ kiểm định, quan trắc môi trường lao động, trên nền tảng am hiểu tàu, thiết bị và quy trình khai thác cảng.",
+    "sub": "cùng dịch vụ kiểm định, quan trắc môi trường lao động – trên nền tảng am hiểu tàu, thiết bị và quy trình khai thác cảng.",
+    "speed": 0.92
+   }
+  ],
+  "l": [
+   {
+    "id": "lb1",
+    "dur": 6.757,
+    "say": "Hoạt động đúng giấy phép, đúng ngành nghề: huấn luyện an toàn, vệ sinh lao động; huấn luyện phòng cháy chữa cháy, sơ cứu; kiểm định thiết bị.",
+    "sub": "Hoạt động đúng giấy phép, đúng ngành nghề: huấn luyện ATVSLĐ; huấn luyện PCCC, sơ cứu; kiểm định thiết bị.",
+    "speed": 0.92
+   },
+   {
+    "id": "lb2",
+    "dur": 7.391,
+    "say": "Chương trình bám sát sáu trụ cột pháp lý: từ an toàn lao động, phòng cháy, sơ cứu, hoá chất, đến hàng hải, thuỷ nội địa và cảng cá.",
+    "sub": "Chương trình bám sát 6 trụ cột pháp lý: từ an toàn lao động, PCCC, sơ cứu, hoá chất, đến hàng hải, thuỷ nội địa và cảng cá.",
+    "speed": 0.92
+   }
+  ],
+  "c": [
+   {
+    "id": "cb1",
+    "dur": 3.314,
+    "say": "Năm loại hình cảng, năm bộ giải pháp đào tạo riêng cho từng cảng.",
+    "sub": "5 loại hình cảng – 5 bộ giải pháp đào tạo riêng cho từng cảng.",
+    "speed": 0.9
+   },
+   {
+    "id": "cb2",
+    "dur": 5.399,
+    "say": "Cảng biển: cẩu bờ, cẩu khung, xe nâng, xếp dỡ, chằng buộc hàng trên tàu, hàng nguy hiểm và an ninh cảng.",
+    "sub": "Cảng biển: cẩu bờ, cẩu khung, xe nâng, xếp dỡ, chằng buộc hàng trên tàu, hàng nguy hiểm và an ninh cảng.",
+    "speed": 0.98
+   },
+   {
+    "id": "cb3",
+    "dur": 5.166,
+    "say": "Cảng thuỷ nội địa: cần trục, cẩu nổi, buộc dây tàu, làm việc sát mép nước, phương tiện chở xăng dầu.",
+    "sub": "Cảng thuỷ nội địa: cần trục, cẩu nổi, buộc dây tàu, làm việc sát mép nước, phương tiện chở xăng dầu.",
+    "speed": 0.98
+   },
+   {
+    "id": "cb4",
+    "dur": 4.214,
+    "say": "Cảng cạn: xe nâng, kho hàng lẻ, đóng rút hàng, kiểm tra khí độc trước khi mở hàng.",
+    "sub": "Cảng cạn ICD: xe nâng, kho hàng lẻ CFS, đóng rút hàng, kiểm tra khí độc trước khi mở hàng.",
+    "speed": 0.98
+   },
+   {
+    "id": "cb5",
+    "dur": 5.789,
+    "say": "Cảng chuyên dùng: xăng dầu, khí hoá lỏng, hoá chất, than; không gian hạn chế, làm việc nóng, ứng phó sự cố.",
+    "sub": "Cảng chuyên dùng: xăng dầu, khí hoá lỏng, hoá chất, than; không gian hạn chế, làm việc nóng, ứng phó sự cố.",
+    "speed": 0.98
+   },
+   {
+    "id": "cb6",
+    "dur": 4.389,
+    "say": "Cảng cá: kho lạnh, máy đá a mô ni ắc, bốc xếp thuỷ sản, an toàn điện nơi ẩm ướt.",
+    "sub": "Cảng cá: kho lạnh, máy đá NH₃, bốc xếp thuỷ sản, an toàn điện nơi ẩm ướt.",
+    "speed": 0.98
+   }
+  ],
+  "g": [
+   {
+    "id": "gb1",
+    "dur": 4.853,
+    "say": "Huấn luyện an toàn, vệ sinh lao động bắt buộc, đủ sáu nhóm, đúng đối tượng, đúng thời lượng:",
+    "sub": "Huấn luyện ATVSLĐ bắt buộc – đủ 6 nhóm, đúng đối tượng, đúng thời lượng:",
+    "speed": 0.9
+   },
+   {
+    "id": "gb2",
+    "dur": 6.29,
+    "say": "nhóm một, người quản lý; nhóm hai, cán bộ an toàn; nhóm ba, lái cẩu, xe nâng, xếp dỡ, thợ hàn, thợ điện;",
+    "sub": "nhóm 1 – người quản lý; nhóm 2 – cán bộ an toàn; nhóm 3 – lái cẩu, xe nâng, xếp dỡ, thợ hàn, thợ điện;",
+    "speed": 0.92
+   },
+   {
+    "id": "gb3",
+    "dur": 4.853,
+    "say": "nhóm bốn, người lao động khác; nhóm năm, nhân viên y tế; nhóm sáu, an toàn vệ sinh viên.",
+    "sub": "nhóm 4 – người lao động khác; nhóm 5 – nhân viên y tế; nhóm 6 – an toàn, vệ sinh viên.",
+    "speed": 0.92
+   }
+  ],
+  "m": [
+   {
+    "id": "mb1",
+    "dur": 6.235,
+    "say": "Từ từng vị trí công việc, Đa Cô xác định đúng khoá học cần thiết: cơ sở cho kế hoạch năm, báo giá và quản lý chứng nhận.",
+    "sub": "Từ từng vị trí công việc, DAKO xác định đúng khoá học cần thiết: cơ sở cho kế hoạch năm, báo giá và quản lý chứng nhận.",
+    "speed": 0.92
+   }
+  ],
+  "q": [
+   {
+    "id": "qb1",
+    "dur": 5.317,
+    "say": "Giấy tờ đúng mẫu, đúng hạn, sẵn sàng thanh tra: giấy chứng nhận, thẻ an toàn, sổ theo dõi huấn luyện.",
+    "sub": "Giấy tờ đúng mẫu, đúng hạn, sẵn sàng thanh tra: giấy chứng nhận, thẻ an toàn, sổ theo dõi huấn luyện.",
+    "speed": 0.92
+   },
+   {
+    "id": "qb2",
+    "dur": 3.274,
+    "say": "Đa Cô theo dõi hạn hiệu lực và nhắc tái huấn luyện trước ba mươi ngày.",
+    "sub": "DAKO theo dõi hạn hiệu lực và nhắc tái huấn luyện trước 30 ngày.",
+    "speed": 0.92
+   }
+  ],
+  "w": [
+   {
+    "id": "wb1",
+    "dur": 7.535,
+    "say": "Năm bước triển khai: khảo sát hiện trạng; lập kế hoạch và báo giá; huấn luyện tại cảng; sát hạch, cấp chứng nhận; quản lý và tái huấn luyện cho doanh nghiệp.",
+    "sub": "5 bước triển khai: khảo sát hiện trạng; lập kế hoạch và báo giá; huấn luyện tại cảng; sát hạch, cấp chứng nhận; quản lý và tái huấn luyện.",
+    "speed": 0.92
+   }
+  ],
+  "f": [
+   {
+    "id": "fb1",
+    "dur": 2.819,
+    "say": "Lý thuyết gắn với thực hành, ngay trên thiết bị của chính cảng:",
+    "sub": "Lý thuyết gắn với thực hành, ngay trên thiết bị của chính cảng:",
+    "speed": 0.92
+   },
+   {
+    "id": "fb2",
+    "dur": 5.754,
+    "say": "diễn tập chữa cháy, sơ cứu, ứng phó hoá chất, an toàn nâng hạ, hàn cắt, buộc dây tàu, phao áo cứu sinh.",
+    "sub": "diễn tập chữa cháy, sơ cứu CPR – AED, ứng phó hoá chất, an toàn nâng hạ, hàn cắt, buộc dây tàu, phao áo cứu sinh.",
+    "speed": 0.98
+   }
+  ],
+  "e": [
+   {
+    "id": "eb1",
+    "dur": 6.761,
+    "say": "Ba văn phòng tại Thành phố Hồ Chí Minh, Nha Trang và Hà Nội, sẵn sàng khảo sát và đề xuất kế hoạch đào tạo cho cảng của Quý doanh nghiệp.",
+    "sub": "Ba văn phòng tại TP. Hồ Chí Minh, Nha Trang và Hà Nội – sẵn sàng khảo sát và đề xuất kế hoạch đào tạo cho cảng của Quý doanh nghiệp.",
+    "speed": 0.92
+   },
+   {
+    "id": "eb2",
+    "dur": 3.123,
+    "say": "An toàn hôm nay, phát triển bền vững ngày mai, cùng Đa Cô.",
+    "sub": "An toàn hôm nay – phát triển bền vững ngày mai, cùng DAKO.",
+    "speed": 0.88
+   }
+  ]
+ }
+}
