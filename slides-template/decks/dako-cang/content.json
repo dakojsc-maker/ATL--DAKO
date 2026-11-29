@@ -6,8 +6,9 @@
   "gpdkkd": "assets/images/src/dako/gpdkkd.jpg",
   "xn1": "assets/images/src/dako/xacnhan_nganhnghe_1.jpg",
   "xn2": "assets/images/src/dako/xacnhan_nganhnghe_2.jpg",
-  "cards": "assets/images/src/dako/the_atld.jpg",
-  "cards_set": "assets/images/src/dako/the_atld_set.jpg",
+  "gcn_bia": "assets/images/src/dako/gcn_bia.jpg",
+  "gcn_trong": "assets/images/src/dako/gcn_trong.jpg",
+  "the_n3": "assets/images/src/dako/the_atld_cang.png",
   "cover": "ceb57d81d3a24f58",
   "sea_vn": "c4e3793226c749ee",
   "sea_ct": "3bf2db12540358c6",
@@ -41,7 +42,7 @@
   "lifejacket": "9350f76d7a252e61"
  },
  "bg_photo": "3bf2db12540358c6",
- "credit_intro": "Ảnh cảng và hiện trường: Open Images (Flickr, giấy phép CC BY 2.0) — tác giả ghi bên dưới. Ảnh lớp huấn luyện, giấy tờ pháp lý và Thẻ an toàn: tư liệu của DAKO (đã che thông tin cá nhân).",
+ "credit_intro": "Ảnh cảng và hiện trường: Open Images (Flickr, giấy phép CC BY 2.0) — tác giả ghi bên dưới. Giấy tờ pháp lý, Giấy chứng nhận huấn luyện ATVSLĐ và Thẻ an toàn lao động: tư liệu của DAKO (đã che thông tin cá nhân của học viên).",
  "slides": [
   {
    "slide": "cover",
@@ -170,10 +171,10 @@
      "text": "Mỗi loại cảng có **bộ khóa học chuẩn**: tên khóa, đối tượng, thời lượng, giấy tờ được cấp, căn cứ pháp lý — sẵn sàng chào bán và ký hợp đồng."
     },
     {
-     "photo": "cards_set",
+     "photo": "gcn_bia",
      "focus": [
       0.5,
-      0.25
+      0.55
      ],
      "title": "Kế hoạch – báo giá – chứng nhận",
      "text": "Từ **ma trận vị trí × khóa học**, DAKO lập kế hoạch năm, báo giá và quản lý hạn GCN, Thẻ an toàn, nhắc tái huấn luyện."
@@ -1674,42 +1675,51 @@
     [
      "GCN huấn luyện ATVSLĐ",
      "Nhóm 1, 2, 5, 6",
-     "2 năm · định kỳ ≥ 50% thời lượng"
+     "2 năm · định kỳ ≥ 50%"
     ],
     [
-     "Thẻ an toàn",
-     "Nhóm 3 (ghi rõ công việc)",
+     "Thẻ an toàn lao động",
+     "Nhóm 3, ghi rõ công việc",
      "2 năm"
     ],
     [
      "Sổ theo dõi huấn luyện",
      "Nhóm 4",
-     "Huấn luyện lại hằng năm"
-    ],
-    [
-     "Chứng nhận nghiệp vụ PCCC & CNCH",
-     "Người được phân công, đội PCCC",
-     "Huấn luyện 5 năm · bồi dưỡng hằng năm"
-    ],
-    [
-     "Sổ theo dõi huấn luyện sơ cứu",
-     "Người lao động, lực lượng sơ cứu",
      "Hằng năm"
     ],
     [
-     "QĐ công nhận kết quả huấn luyện hóa chất",
-     "Nhóm 1–3 theo NĐ 25/2026",
-     "2 năm · lưu hồ sơ ≥ 3 năm"
+     "Chứng nhận PCCC & CNCH ◆",
+     "Người phân công, đội PCCC",
+     "5 năm · bồi dưỡng/năm"
     ],
     [
-     "GCN, chứng chỉ chuyên ngành ◆",
-     "An ninh cảng biển, phương tiện chở xăng dầu…",
-     "Theo quy định chuyên ngành"
+     "Sổ theo dõi sơ cứu",
+     "NLĐ, lực lượng sơ cứu",
+     "Hằng năm"
+    ],
+    [
+     "QĐ công nhận – hóa chất",
+     "Nhóm 1–3 (NĐ 25/2026)",
+     "2 năm · lưu hồ sơ 3 năm"
+    ],
+    [
+     "Chứng chỉ chuyên ngành ◆",
+     "An ninh cảng, tàu xăng dầu",
+     "Theo chuyên ngành"
     ]
    ],
-   "image": "cards",
+   "images": [
+    [
+     "gcn_trong",
+     "GCN huấn luyện ATVSLĐ · nhóm 1, 2, 5, 6"
+    ],
+    [
+     "the_n3",
+     "Thẻ an toàn · nhóm 3 · xếp dỡ tại cảng"
+    ]
+   ],
    "note": "DAKO lập sổ cấp, theo dõi hạn hiệu lực và **nhắc tái huấn luyện trước 30 ngày**.",
-   "notes": "Các loại giấy tờ được cấp và thời hạn hiệu lực. Mẫu bên phải là Thẻ an toàn lao động do DAKO cấp (đã che thông tin cá nhân)."
+   "notes": "Các loại giấy tờ được cấp và thời hạn hiệu lực. Bên phải là mẫu thật của DAKO: Giấy chứng nhận huấn luyện ATVSLĐ (số DAKO-N2-12/2026, hiệu lực 2 năm — đã che thông tin cá nhân của học viên) và mẫu Thẻ an toàn lao động nhóm 3 cho công việc xếp dỡ hàng hóa trên tàu/cầu cảng (số DAKO-N3-02/2026)."
   },
   {
    "slide": "process",

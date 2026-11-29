@@ -740,16 +740,18 @@ def matrix(prs, ctx, c):
 
 # ================================================================== 11. certificates issued + validity
 def certs(prs, ctx, c):
+    """Table of documents issued + real samples on the right: "images" = [[key, label], ...] stacked (or "image")."""
     s = _new(prs, ctx, c, bg='bg_plain')
     ch = chrome(s, ctx, c, active='certs')
-    hd, y = heading(s, c.get('kicker', ''), c['title'], w=8.4, size=28, lead=c.get('lead'), lead_size=15,
-                    lead_w=8.3, max_lines=2)
+    lw = 8.2
+    hd, y = heading(s, c.get('kicker', ''), c['title'], w=lw, size=27, lead=c.get('lead'), lead_size=15,
+                    lead_w=lw, max_lines=1)
     rows = c['rows']
-    top = max(y + 0.05, 2.35)
-    col_w = [3.0, 2.85, 2.45]
+    top = max(y + 0.05, 2.1)
+    col_w = [3.1, 2.75, 2.35]
     nr = len(rows) + 1
-    hs = [0.44] + [max(0.52, max(K.n_lines(t, F('body'), 13, w - 0.22) for t, w in zip(r, col_w)) * 13 / 72 * 1.22
-                       + 0.12) for r in rows]
+    hs = [0.42] + [max(0.5, max(K.n_lines(t, F('semi'), 13, w - 0.22) for t, w in zip(r, col_w)) * 13 / 72 * 1.28
+                       + 0.1) for r in rows]
     gf = s.shapes.add_table(nr, 3, K.E(ML), K.E(top), K.E(sum(col_w)), K.E(sum(hs)))
     tbl = gf.table
     tblPr = tbl._tbl.tblPr
@@ -767,24 +769,50 @@ def certs(prs, ctx, c):
         _borders(tbl.cell(0, j), C['gold'])
     for r, row in enumerate(rows, start=1):
         fill = C['panel'] if r % 2 else C['panel2']
-        _cell(tbl.cell(r, 0), [[(row[0], {'font': F('semi'), 'size': 13.5})]], fill)
-        _cell(tbl.cell(r, 1), [[(row[1], {'size': 13, 'color': C['text']})]], fill)
-        _cell(tbl.cell(r, 2), [[(row[2], {'font': F('semi'), 'size': 13, 'color': C['gold2']})]], fill)
+        name = [(t, dict(o, font=o.get('font', F('semi')))) for t, o in _sym(row[0], 13)]   # ◆ in gold
+        _cell(tbl.cell(r, 0), [name], fill)
+        _cell(tbl.cell(r, 1), [[(row[1], {'size': 12.5, 'color': C['text']})]], fill)
+        _cell(tbl.cell(r, 2), [[(row[2], {'font': F('semi'), 'size': 12.5, 'color': C['gold2']})]], fill)
         for j in range(3):
             _borders(tbl.cell(r, j), C['line'])
     gf.name = '!!table'
-    card = K.picture(s, pic(ctx, c['image']), 9.75, 1.0, 2.45, 4.9, nm='!!card_img')
-    K.set_line(card, C['gold'], 2.0)
-    K.shadow(card, blur=0.4, dist=0.12, alpha=55, color='000000', angle=90)
-    K._ensure_ln_before_effects(card)
-    nb = panel(s, 9.35, 6.05, SW - ML - 9.35, 0.85, alpha=88, fill=C['bg'])
-    K.set_line(nb, C['gold'], 1.25)
-    nt = text(s, 9.5, 6.07, SW - ML - 9.65, 0.81, c.get('note', ''), 12, 'body', C['white'], anchor='m',
-              line_sp=1.05, hi_font='semi')
+    bot = top + sum(hs)
+    note = []
+    if c.get('note') and bot + 0.75 < SH - 0.3:
+        nb = panel(s, ML, bot + 0.18, lw, 0.6, alpha=88, fill=C['bg'])
+        K.set_line(nb, C['gold'], 1.25)
+        nb_i = K.icon(s, 'bell-ring', ML + 0.2, bot + 0.3, 0.36, C['gold'])
+        nt = text(s, ML + 0.7, bot + 0.18, lw - 0.85, 0.6, c['note'], 13, 'body', C['white'], anchor='m',
+                  hi_font='semi')
+        note = [nb, nb_i, nt]
+    # real samples, stacked in the right column
+    from PIL import Image
+    imgs = c.get('images') or [[c['image'], '']]
+    x0, x1, y0, y1, g = lw + ML + 0.3, SW - ML, 1.36, SH - 0.6, 0.46      # label sits just above each image
+    ratios = [Image.open(pic(ctx, k)).size for k, _ in imgs]
+    ratios = [h / w for w, h in ratios]
+    w = min(x1 - x0, (y1 - y0 - g * (len(imgs) - 1)) / sum(ratios))
+    x = x0 + (x1 - x0 - w) / 2
+    yy = y0
+    samples = []
+    for (key, label), r in zip(imgs, ratios):
+        h = w * r
+        p = K.picture(s, pic(ctx, key), x, yy, w, h, nm=f'!!sample_{key}')
+        if not pic(ctx, key).lower().endswith('.png'):      # PNG samples (cards) carry their own frame
+            K.set_line(p, C['gold'], 1.5)
+        K.shadow(p, blur=0.4, dist=0.12, alpha=55, color='000000', angle=90)
+        K._ensure_ln_before_effects(p)
+        grp = [p]
+        if label:
+            pl, pw = pill(s, x, yy - 0.42, label, size=11, fill=C['gold'], color=C['ink'], h=0.36,
+                          font='xbold')
+            grp.append(pl)
+        samples.append(grp)
+        yy += h + g
     K.anims(s, hd, 'fade', 0.1, 0.1, 0.45)
     K.anim(s, gf, 'fade', 0.4, 0.7)
-    K.anim(s, card, 'fly_r', 0.5, 0.6)
-    K.anims(s, [nb, nt], 'fade', 1.1, 0.05, 0.5)
+    K.anims(s, samples, 'fly_r', 0.5, 0.25, 0.6)
+    K.anims(s, note, 'fade', 1.2, 0.05, 0.5)
     _notes(s, c)
     return s
 

@@ -18,7 +18,7 @@ D = 'assets/images/src/dako/'
 PHOTOS = {
     'logo': D + 'logo_dako.png',
     'gpdkkd': D + 'gpdkkd.jpg', 'xn1': D + 'xacnhan_nganhnghe_1.jpg', 'xn2': D + 'xacnhan_nganhnghe_2.jpg',
-    'cards': D + 'the_atld.jpg', 'cards_set': D + 'the_atld_set.jpg',
+    'gcn_bia': D + 'gcn_bia.jpg', 'gcn_trong': D + 'gcn_trong.jpg', 'the_n3': D + 'the_atld_cang.png',
     # real port photos (Open Images, CC BY 2.0)
     'cover': 'ceb57d81d3a24f58', 'sea_vn': 'c4e3793226c749ee', 'sea_ct': '3bf2db12540358c6',
     'sea_sts': '10e25266510a07a3', 'sea_cranes': 'de29d892ded7628a', 'sea_mhc': '8b6e12bac7a52a0c',
@@ -335,7 +335,7 @@ def build():
                dict(photo='signal', title='Danh mục sản phẩm đào tạo',
                     text='Mỗi loại cảng có **bộ khóa học chuẩn**: tên khóa, đối tượng, thời lượng, giấy tờ được cấp, '
                          'căn cứ pháp lý — sẵn sàng chào bán và ký hợp đồng.'),
-               dict(photo='cards_set', focus=[0.5, 0.25], title='Kế hoạch – báo giá – chứng nhận',
+               dict(photo='gcn_bia', focus=[0.5, 0.55], title='Kế hoạch – báo giá – chứng nhận',
                     text='Từ **ma trận vị trí × khóa học**, DAKO lập kế hoạch năm, báo giá và quản lý hạn GCN, Thẻ an '
                          'toàn, nhắc tái huấn luyện.')],
         notes='Bộ tài liệu này phục vụ đồng thời ba mục đích: căn cứ tư vấn cho lãnh đạo cảng, danh mục sản phẩm để chào '
@@ -413,19 +413,19 @@ def build():
     S.append(dict(
         slide='certs', id='certs', kicker='Giấy tờ được cấp · quản lý chứng nhận',
         title='Đúng mẫu, đúng hạn – **sẵn sàng thanh tra**',
-        rows=[['GCN huấn luyện ATVSLĐ', 'Nhóm 1, 2, 5, 6', '2 năm · định kỳ ≥ 50% thời lượng'],
-              ['Thẻ an toàn', 'Nhóm 3 (ghi rõ công việc)', '2 năm'],
-              ['Sổ theo dõi huấn luyện', 'Nhóm 4', 'Huấn luyện lại hằng năm'],
-              ['Chứng nhận nghiệp vụ PCCC & CNCH', 'Người được phân công, đội PCCC', 'Huấn luyện 5 năm · bồi dưỡng '
-                                                                                   'hằng năm'],
-              ['Sổ theo dõi huấn luyện sơ cứu', 'Người lao động, lực lượng sơ cứu', 'Hằng năm'],
-              ['QĐ công nhận kết quả huấn luyện hóa chất', 'Nhóm 1–3 theo NĐ 25/2026', '2 năm · lưu hồ sơ ≥ 3 năm'],
-              ['GCN, chứng chỉ chuyên ngành ◆', 'An ninh cảng biển, phương tiện chở xăng dầu…', 'Theo quy định '
-                                                                                                'chuyên ngành']],
-        image='cards',
+        rows=[['GCN huấn luyện ATVSLĐ', 'Nhóm 1, 2, 5, 6', '2 năm · định kỳ ≥ 50%'],
+              ['Thẻ an toàn lao động', 'Nhóm 3, ghi rõ công việc', '2 năm'],
+              ['Sổ theo dõi huấn luyện', 'Nhóm 4', 'Hằng năm'],
+              ['Chứng nhận PCCC & CNCH ◆', 'Người phân công, đội PCCC', '5 năm · bồi dưỡng/năm'],
+              ['Sổ theo dõi sơ cứu', 'NLĐ, lực lượng sơ cứu', 'Hằng năm'],
+              ['QĐ công nhận – hóa chất', 'Nhóm 1–3 (NĐ 25/2026)', '2 năm · lưu hồ sơ 3 năm'],
+              ['Chứng chỉ chuyên ngành ◆', 'An ninh cảng, tàu xăng dầu', 'Theo chuyên ngành']],
+        images=[['gcn_trong', 'GCN huấn luyện ATVSLĐ · nhóm 1, 2, 5, 6'],
+                ['the_n3', 'Thẻ an toàn · nhóm 3 · xếp dỡ tại cảng']],
         note='DAKO lập sổ cấp, theo dõi hạn hiệu lực và **nhắc tái huấn luyện trước 30 ngày**.',
-        notes='Các loại giấy tờ được cấp và thời hạn hiệu lực. Mẫu bên phải là Thẻ an toàn lao động do DAKO cấp (đã che '
-              'thông tin cá nhân).'))
+        notes='Các loại giấy tờ được cấp và thời hạn hiệu lực. Bên phải là mẫu thật của DAKO: Giấy chứng nhận huấn '
+              'luyện ATVSLĐ (số DAKO-N2-12/2026, hiệu lực 2 năm — đã che thông tin cá nhân của học viên) và mẫu '
+              'Thẻ an toàn lao động nhóm 3 cho công việc xếp dỡ hàng hóa trên tàu/cầu cảng (số DAKO-N3-02/2026).'))
     S.append(dict(
         slide='process', kicker='Quy trình triển khai', title='Năm bước từ **khảo sát đến chứng nhận**',
         steps=[['scan-search', 'Khảo sát hiện trạng', 'Loại hình cảng, vị trí công việc, thiết bị, hồ sơ hiện có.'],
@@ -468,8 +468,8 @@ if __name__ == '__main__':
     data = dict(template='M08', title='DAKO – Đào tạo an toàn cho doanh nghiệp cảng', photos=PHOTOS,
                 bg_photo='3bf2db12540358c6',
                 credit_intro='Ảnh cảng và hiện trường: Open Images (Flickr, giấy phép CC BY 2.0) — tác giả ghi bên dưới. '
-                             'Ảnh lớp huấn luyện, giấy tờ pháp lý và Thẻ an toàn: tư liệu của DAKO (đã che thông tin '
-                             'cá nhân).',
+                             'Giấy tờ pháp lý, Giấy chứng nhận huấn luyện ATVSLĐ và Thẻ an toàn lao động: tư liệu của '
+                             'DAKO (đã che thông tin cá nhân của học viên).',
                 slides=build())
     out = os.path.join(HERE, 'content.json')
     json.dump(data, open(out, 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
