@@ -603,10 +603,10 @@ def _sym(t, size):
     return out
 
 
-def _ct_heights(rows, col_w, name_size, sub_size, size):
+def _ct_heights(rows, col_w, name_size, sub_size, size, start=1):
     lh = 1.3                                            # line height factor of Be Vietnam Pro in Office/LibreOffice
     hs = [0.44]
-    for r, row in enumerate(rows, start=1):
+    for r, row in enumerate(rows, start=start):
         name = f'{r:02d}  ' + row[0]
         h1 = 0.1 + K.n_lines(name, F('semi'), name_size, col_w[0] - 0.24) * name_size / 72 * lh
         if row[1]:
@@ -618,13 +618,15 @@ def _ct_heights(rows, col_w, name_size, sub_size, size):
 
 
 def course_table(s, x, y, rows, col_w, header=('Khóa huấn luyện · Đối tượng', 'Thời lượng', 'Giấy tờ được cấp',
-                                              'Căn cứ pháp lý'), name_size=14.5, sub_size=12, size=13, max_h=None):
-    """rows: [name, audience, duration, certificate, legal]. Fonts shrink until the table fits max_h.
-    Returns (graphicFrame, bottom y)."""
+                                              'Căn cứ pháp lý'), name_size=14.5, sub_size=12, size=13, max_h=None,
+                 kinds=('dur', 'cert', 'law'), start=1):
+    """rows: [name, sub-line, col1, col2, col3]; kinds style columns 1–3: 'dur' (gold, centred), 'cert' (★ ◆ in gold),
+    'law' (small, centred), 'who' (left-aligned text). Rows are numbered from start. Fonts shrink until the table
+    fits max_h. Returns (graphicFrame, bottom y)."""
     k = 1.0
     while True:
         ns, ss, cs = name_size * k, sub_size * k, size * k
-        heights = _ct_heights(rows, col_w, ns, ss, cs)
+        heights = _ct_heights(rows, col_w, ns, ss, cs, start)
         if max_h is None or sum(heights) <= max_h or k < 0.76:
             break
         k -= 0.03
@@ -644,19 +646,27 @@ def course_table(s, x, y, rows, col_w, header=('Khóa huấn luyện · Đối t
     for cidx, t in enumerate(header):
         cell = tbl.cell(0, cidx)
         _cell(cell, [[(t.upper(), {'font': F('xbold'), 'size': 11.5, 'color': C['ink']})]], C['gold'],
-              align='l' if cidx == 0 else 'c')
+              align='l' if cidx == 0 or kinds[cidx - 1] == 'who' else 'c')
         _borders(cell, C['gold'])
-    for r, row in enumerate(rows, start=1):
+    for i, row in enumerate(rows):
+        r, num = i + 1, i + start
         fill = C['panel'] if r % 2 else C['panel2']
-        name, aud, dur, cert, law = row
-        paras = [[(f'{r:02d}  ', {'font': F('xbold'), 'size': ns, 'color': C['gold']}),
+        name, aud = row[:2]
+        paras = [[(f'{num:02d}  ', {'font': F('xbold'), 'size': ns, 'color': C['gold']}),
                   (name, {'font': F('semi'), 'size': ns})]]
         if aud:
             paras.append([(aud, {'size': ss, 'color': C['muted']})])
         _cell(tbl.cell(r, 0), paras, fill)
-        _cell(tbl.cell(r, 1), [[(dur, {'font': F('semi'), 'size': cs, 'color': C['gold2']})]], fill, align='c')
-        _cell(tbl.cell(r, 2), [_sym(cert, cs)], fill, align='c')
-        _cell(tbl.cell(r, 3), [[(law, {'size': cs - 0.5, 'color': C['text']})]], fill, align='c')
+        for cidx, (kind, val) in enumerate(zip(kinds, row[2:]), start=1):
+            if kind == 'dur':
+                _cell(tbl.cell(r, cidx), [[(val, {'font': F('semi'), 'size': cs, 'color': C['gold2']})]], fill,
+                      align='c')
+            elif kind == 'cert':
+                _cell(tbl.cell(r, cidx), [_sym(val, cs)], fill, align='c')
+            elif kind == 'who':
+                _cell(tbl.cell(r, cidx), [[(val, {'size': cs, 'color': C['text']})]], fill)
+            else:
+                _cell(tbl.cell(r, cidx), [[(val, {'size': cs - 0.5, 'color': C['text']})]], fill, align='c')
         for cidx in range(nc):
             _borders(tbl.cell(r, cidx), C['line'])
     gf.name = '!!table'
@@ -675,6 +685,32 @@ def courses(prs, ctx, c):
     gf, bot = course_table(s, ML, ty, c['rows'], col_w, name_size=c.get('name_size', 14.5),
                            sub_size=c.get('sub_size', 12), size=c.get('size', 13), max_h=SH - 0.82 - ty)
     leg = K.text(s, ML + 3.15, SH - 0.64, SW - 2 * ML - 4.0, 0.4, [_sym(c.get('legend', ''), 11.5)], size=11.5,
+                 font=F('body'), color=C['muted'], anchor='m')
+    K.anim(s, thumb, 'fade', 0.0, 0.4)
+    K.anims(s, hd, 'fade', 0.1, 0.1, 0.45)
+    K.anim(s, gf, 'fade', 0.4, 0.7)
+    K.anim(s, leg, 'fade', 1.0, 0.4)
+    _notes(s, c)
+    return s
+
+
+def equipment(prs, ctx, c):
+    """Operator-certificate courses for port equipment: rows [course, customers, trainees, duration, certificate],
+    numbered from "start" so a long list can run over several slides; photo thumbnail top-right."""
+    s = _new(prs, ctx, c, bg='bg_plain')
+    ch = chrome(s, ctx, c, active=c.get('active', 'certs'))
+    thumb = photo(s, ctx, c['photo'], SW - ML - 2.6, 0.98, 2.6, 1.25, nm='!!equip_photo',
+                  focus=tuple(c.get('focus', (0.5, 0.5))), shadow=False, radius=0.1)
+    hd, y = heading(s, c.get('kicker', ''), c['title'], y=0.95, w=9.2, size=27, lead=c.get('lead'), lead_size=14,
+                    lead_w=9.2, max_lines=1)
+    col_w = c.get('col_w', [3.5, 3.25, 1.95, 3.43])
+    ty = max(y + 0.04, 2.35)
+    gf, bot = course_table(s, ML, ty, c['rows'], col_w,
+                           header=('Thiết bị · khách hàng', 'Đối tượng học', 'Thời lượng', 'Chứng chỉ'),
+                           name_size=c.get('name_size', 15), sub_size=c.get('sub_size', 12),
+                           size=c.get('size', 13), max_h=SH - 0.82 - ty, kinds=('who', 'dur', 'cert'),
+                           start=c.get('start', 1))
+    leg = K.text(s, ML, SH - 0.64, SW - 2 * ML - 0.9, 0.4, [_sym(c.get('legend', ''), 11.5)], size=11.5,
                  font=F('body'), color=C['muted'], anchor='m')
     K.anim(s, thumb, 'fade', 0.0, 0.4)
     K.anims(s, hd, 'fade', 0.1, 0.1, 0.45)

@@ -1722,6 +1722,124 @@
    "notes": "Các loại giấy tờ được cấp và thời hạn hiệu lực. Bên phải là mẫu thật của DAKO: Giấy chứng nhận huấn luyện ATVSLĐ (số DAKO-N2-12/2026, hiệu lực 2 năm — đã che thông tin cá nhân của học viên) và mẫu Thẻ an toàn lao động nhóm 3 cho công việc xếp dỡ hàng hóa trên tàu/cầu cảng (số DAKO-N3-02/2026)."
   },
   {
+   "slide": "equipment",
+   "id": "equip1",
+   "kicker": "Đào tạo chứng chỉ vận hành · 1/2",
+   "title": "Vận hành **thiết bị, phương tiện chuyên dùng**",
+   "lead": "12 chương trình theo thứ tự ưu tiên nhu cầu tại cảng – từ xe nâng hàng đến cẩu QC.",
+   "rows": [
+    [
+     "Vận hành xe nâng hàng",
+     "Hầu hết các cảng",
+     "Công nhân xếp dỡ, thủ kho",
+     "Sơ cấp · 3 tháng",
+     "Chứng chỉ sơ cấp + Thẻ AT nhóm 3"
+    ],
+    [
+     "Vận hành cầu trục",
+     "Cảng, kho, xưởng",
+     "Công nhân kho, xưởng, bảo trì",
+     "Sơ cấp · 3 tháng",
+     "Chứng chỉ sơ cấp + Thẻ AT nhóm 3"
+    ],
+    [
+     "Vận hành cổng trục",
+     "Cảng tổng hợp",
+     "Công nhân xếp dỡ bãi, kho hàng",
+     "Sơ cấp · 3 tháng",
+     "Chứng chỉ sơ cấp + Thẻ AT nhóm 3"
+    ],
+    [
+     "Vận hành xe cẩu tự hành",
+     "Cảng hàng tổng hợp",
+     "Lái xe có GPLX hạng C trở lên",
+     "Sơ cấp · 3 tháng",
+     "Chứng chỉ sơ cấp + Thẻ AT nhóm 3"
+    ],
+    [
+     "Vận hành xe nâng người",
+     "Cảng, bảo trì",
+     "Kỹ thuật bảo trì, làm việc trên cao",
+     "Sơ cấp · 3 tháng",
+     "Chứng chỉ sơ cấp + Thẻ AT nhóm 3"
+    ],
+    [
+     "Vận hành xe xúc lật",
+     "Cảng hàng rời",
+     "Công nhân bốc xếp hàng rời",
+     "Sơ cấp · 3 tháng",
+     "Chứng chỉ sơ cấp"
+    ]
+   ],
+   "start": 1,
+   "photo": "forklift",
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "legend": "Sơ cấp 3 tháng – 1 năm (TT 79/2026/TT-BGDĐT)  · Thẻ AT nhóm 3: 24 giờ (NĐ 44/2016)  · ★ chương trình DAKO",
+   "notes": "Đào tạo chứng chỉ vận hành thiết bị, phương tiện chuyên dùng trong cảng – phần 1/2, khóa 01–06. Trình độ sơ cấp học từ 3 tháng đến 1 năm theo Thông tư 79/2026/TT-BGDĐT (Quy chế đào tạo trong giáo dục nghề nghiệp, thay TT 42/2015 và 43/2015); chứng chỉ sơ cấp do cơ sở giáo dục nghề nghiệp đã đăng ký hoạt động cấp. Thiết bị nâng thuộc danh mục nghiêm ngặt (TT 36/2019) còn phải huấn luyện ATVSLĐ nhóm 3 – Thẻ an toàn 24 giờ. Xe cẩu tự hành, xe đầu kéo, máy xúc, máy đào khi tham gia giao thông đường bộ còn cần giấy phép lái xe hoặc chứng chỉ bồi dưỡng kiến thức pháp luật giao thông theo Luật TTATGTĐB 2024."
+  },
+  {
+   "slide": "equipment",
+   "id": "equip2",
+   "kicker": "Đào tạo chứng chỉ vận hành · 2/2",
+   "title": "Vận hành **thiết bị, phương tiện chuyên dùng**",
+   "lead": "Thiết bị container, hàng rời và nguồn điện – kèm Thẻ an toàn nhóm 3 khi bắt buộc.",
+   "rows": [
+    [
+     "Vận hành xe đào",
+     "Cảng hàng rời",
+     "Công nhân bốc xếp, khai thác bãi",
+     "Sơ cấp · 3 tháng",
+     "Chứng chỉ sơ cấp"
+    ],
+    [
+     "Vận hành xe đầu kéo cảng",
+     "Cảng container",
+     "Lái xe có GPLX hạng CE",
+     "40 giờ ★",
+     "Chứng nhận DAKO ★"
+    ],
+    [
+     "Vận hành Reach Stacker",
+     "Cảng container",
+     "Lái xe nâng có kinh nghiệm",
+     "Sơ cấp · 3 tháng",
+     "Chứng chỉ sơ cấp + Thẻ AT nhóm 3"
+    ],
+    [
+     "Vận hành cẩu RTG",
+     "Cảng container",
+     "Lái cẩu, xe nâng có kinh nghiệm",
+     "Sơ cấp · 3–6 tháng",
+     "Chứng chỉ sơ cấp + Thẻ AT nhóm 3"
+    ],
+    [
+     "Vận hành cẩu QC",
+     "Cảng container · cẩu bờ STS",
+     "Lái cẩu RTG có kinh nghiệm",
+     "Sơ cấp · 3–6 tháng",
+     "Chứng chỉ sơ cấp + Thẻ AT nhóm 3"
+    ],
+    [
+     "Vận hành máy phát điện",
+     "Các cảng",
+     "Thợ điện, kỹ thuật cơ điện",
+     "Sơ cấp · 3 tháng",
+     "Chứng chỉ sơ cấp"
+    ]
+   ],
+   "start": 7,
+   "photo": "sea_cranes",
+   "focus": [
+    0.5,
+    0.45
+   ],
+   "legend": "Sơ cấp 3 tháng – 1 năm (TT 79/2026/TT-BGDĐT)  · Thẻ AT nhóm 3: 24 giờ (NĐ 44/2016)  · ★ chương trình DAKO",
+   "notes": "Đào tạo chứng chỉ vận hành thiết bị, phương tiện chuyên dùng trong cảng – phần 2/2, khóa 07–12. Trình độ sơ cấp học từ 3 tháng đến 1 năm theo Thông tư 79/2026/TT-BGDĐT (Quy chế đào tạo trong giáo dục nghề nghiệp, thay TT 42/2015 và 43/2015); chứng chỉ sơ cấp do cơ sở giáo dục nghề nghiệp đã đăng ký hoạt động cấp. Thiết bị nâng thuộc danh mục nghiêm ngặt (TT 36/2019) còn phải huấn luyện ATVSLĐ nhóm 3 – Thẻ an toàn 24 giờ. Xe cẩu tự hành, xe đầu kéo, máy xúc, máy đào khi tham gia giao thông đường bộ còn cần giấy phép lái xe hoặc chứng chỉ bồi dưỡng kiến thức pháp luật giao thông theo Luật TTATGTĐB 2024."
+  },
+  {
    "slide": "process",
    "kicker": "Quy trình triển khai",
    "title": "Năm bước từ **khảo sát đến chứng nhận**",

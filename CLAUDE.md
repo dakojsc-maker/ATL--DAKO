@@ -69,6 +69,10 @@ Khi người dùng nói "dùng mẫu M03", "mẫu hội an", "mẫu xanh lime"�
    và nút "‹ Danh mục loại cảng" trên mọi trang cảng, bảng khóa học là bảng gốc tự co chữ). Slide nhận `"id"` để làm
    đích liên kết (`about`, `catalog`, `certs`, `contact`, `port1`…`port5`). Ví dụ: `decks/dako-cang/` (sinh từ
    `make_content.py`). Tách bộ riêng cho một loại cảng: giữ slide `port`/`courses` của loại đó trong `make_content.py`.
+   Khi người dùng gửi lại file đã sửa tay trong PowerPoint, **không dựng lại từ mã** (sẽ mất phần sửa): thêm slide
+   vào `make_content.py` rồi chèn thẳng vào file của họ bằng `decks/dako-cang/insert_slides.py <file sửa tay> <ra.pptx>
+   --types <layout> --after-kicker "<kicker slide đứng trước>"` (giữ nguyên chỉnh sửa, nối liên kết, đánh lại số trang,
+   dựng lại slide ẩn nguồn ảnh).
 5. Dựng: `cd slides-template && python <builder> --content decks/<ten>/content.json --out decks/<ten> --name <Ten-File>`.
 6. Kiểm tra: `python <pptx skill>/scripts/office/validate.py <file>`, render sang ảnh (LibreOffice → PDF → PyMuPDF),
    xem từng slide, sửa chữ tràn/chồng lấn, rồi gửi file cho người dùng.

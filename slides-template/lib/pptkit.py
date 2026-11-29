@@ -1104,7 +1104,17 @@ def finalize(s):
 
 
 def notes(s, t):
-    s.notes_slide.notes_text_frame.text = t
+    ns = s.notes_slide
+    if ns.notes_text_frame is None:        # notes master without a body placeholder (files re-saved by PowerPoint)
+        from pptx.oxml import parse_xml
+        from pptx.oxml.ns import nsdecls
+        sp = parse_xml(f'<p:sp {nsdecls("a", "p")}><p:nvSpPr><p:cNvPr id="90" name="Notes Placeholder"/><p:cNvSpPr>'
+               '<a:spLocks noGrp="1"/>'
+               '</p:cNvSpPr><p:nvPr><p:ph type="body" idx="1"/></p:nvPr></p:nvSpPr>'
+               '<p:spPr><a:xfrm><a:off x="685800" y="4343400"/><a:ext cx="5486400" cy="4114800"/></a:xfrm></p:spPr>'
+               '<p:txBody><a:bodyPr/><a:lstStyle/><a:p/></p:txBody></p:sp>')
+        ns.shapes._spTree.append(sp)
+    ns.notes_text_frame.text = t
 
 
 # ================================================================ extra components

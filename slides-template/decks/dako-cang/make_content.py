@@ -36,6 +36,36 @@ PHOTOS = {
 
 LEGEND = '★ DAKO tổ chức & cấp chứng nhận    ◆ phối hợp cơ sở được cấp phép    · thời lượng tối thiểu'
 
+# ---- Đào tạo chứng chỉ vận hành thiết bị, phương tiện chuyên dùng (12 loại, theo thứ tự ưu tiên nhu cầu)
+# [khóa, khách hàng, đối tượng học, thời lượng, chứng chỉ]. Sơ cấp: 3 tháng – 1 năm (TT 79/2026/TT-BGDĐT, thay
+# TT 42/2015 & 43/2015). Thiết bị thuộc danh mục nghiêm ngặt (TT 36/2019) còn phải có Thẻ an toàn nhóm 3.
+SC = 'Sơ cấp · 3 tháng'
+SC6 = 'Sơ cấp · 3–6 tháng'
+CS3 = 'Chứng chỉ sơ cấp + Thẻ AT nhóm 3'
+CS = 'Chứng chỉ sơ cấp'
+EQUIP = [
+    ['Vận hành xe nâng hàng', 'Hầu hết các cảng', 'Công nhân xếp dỡ, thủ kho', SC, CS3],
+    ['Vận hành cầu trục', 'Cảng, kho, xưởng', 'Công nhân kho, xưởng, bảo trì', SC, CS3],
+    ['Vận hành cổng trục', 'Cảng tổng hợp', 'Công nhân xếp dỡ bãi, kho hàng', SC, CS3],
+    ['Vận hành xe cẩu tự hành', 'Cảng hàng tổng hợp', 'Lái xe có GPLX hạng C trở lên', SC, CS3],
+    ['Vận hành xe nâng người', 'Cảng, bảo trì', 'Kỹ thuật bảo trì, làm việc trên cao', SC, CS3],
+    ['Vận hành xe xúc lật', 'Cảng hàng rời', 'Công nhân bốc xếp hàng rời', SC, CS],
+    ['Vận hành xe đào', 'Cảng hàng rời', 'Công nhân bốc xếp, khai thác bãi', SC, CS],
+    ['Vận hành xe đầu kéo cảng', 'Cảng container', 'Lái xe có GPLX hạng CE', '40 giờ ★', 'Chứng nhận DAKO ★'],
+    ['Vận hành Reach Stacker', 'Cảng container', 'Lái xe nâng có kinh nghiệm', SC, CS3],
+    ['Vận hành cẩu RTG', 'Cảng container', 'Lái cẩu, xe nâng có kinh nghiệm', SC6, CS3],
+    ['Vận hành cẩu QC', 'Cảng container · cẩu bờ STS', 'Lái cẩu RTG có kinh nghiệm', SC6, CS3],
+    ['Vận hành máy phát điện', 'Các cảng', 'Thợ điện, kỹ thuật cơ điện', SC, CS],
+]
+EQUIP_LEGEND = 'Sơ cấp 3 tháng – 1 năm (TT 79/2026/TT-BGDĐT)  · Thẻ AT nhóm 3: 24 giờ (NĐ 44/2016)  · ★ chương trình DAKO'
+EQUIP_NOTES = ('Đào tạo chứng chỉ vận hành thiết bị, phương tiện chuyên dùng trong cảng – {part}. Trình độ sơ cấp học '
+               'từ 3 tháng đến 1 năm theo Thông tư 79/2026/TT-BGDĐT (Quy chế đào tạo trong giáo dục nghề nghiệp, thay '
+               'TT 42/2015 và 43/2015); chứng chỉ sơ cấp do cơ sở giáo dục nghề nghiệp đã đăng ký hoạt động cấp. '
+               'Thiết bị nâng thuộc danh mục nghiêm ngặt (TT 36/2019) còn phải huấn luyện ATVSLĐ nhóm 3 – Thẻ an toàn '
+               '24 giờ. Xe cẩu tự hành, xe đầu kéo, máy xúc, máy đào khi tham gia giao thông đường bộ còn cần giấy '
+               'phép lái xe hoặc chứng chỉ bồi dưỡng kiến thức pháp luật giao thông theo Luật TTATGTĐB 2024.')
+
+
 L44 = 'NĐ 44/2016 (sđ NĐ 140/2018)'
 L06 = 'NĐ 44/2016; TT 06/2020'
 LQC = 'QCVN 7:2012/BLĐTBXH'
@@ -426,6 +456,15 @@ def build():
         notes='Các loại giấy tờ được cấp và thời hạn hiệu lực. Bên phải là mẫu thật của DAKO: Giấy chứng nhận huấn '
               'luyện ATVSLĐ (số DAKO-N2-12/2026, hiệu lực 2 năm — đã che thông tin cá nhân của học viên) và mẫu '
               'Thẻ an toàn lao động nhóm 3 cho công việc xếp dỡ hàng hóa trên tàu/cầu cảng (số DAKO-N3-02/2026).'))
+    for part, (rows, start, photo, focus) in enumerate(((EQUIP[:6], 1, 'forklift', [0.5, 0.5]),
+                                                       (EQUIP[6:], 7, 'sea_cranes', [0.5, 0.45])), start=1):
+        S.append(dict(
+            slide='equipment', id=f'equip{part}', kicker=f'Đào tạo chứng chỉ vận hành · {part}/2',
+            title='Vận hành **thiết bị, phương tiện chuyên dùng**',
+            lead=('12 chương trình theo thứ tự ưu tiên nhu cầu tại cảng – từ xe nâng hàng đến cẩu QC.' if part == 1
+                  else 'Thiết bị container, hàng rời và nguồn điện – kèm Thẻ an toàn nhóm 3 khi bắt buộc.'),
+            rows=rows, start=start, photo=photo, focus=focus, legend=EQUIP_LEGEND,
+            notes=EQUIP_NOTES.format(part=f'phần {part}/2, khóa {start:02d}–{start + len(rows) - 1:02d}')))
     S.append(dict(
         slide='process', kicker='Quy trình triển khai', title='Năm bước từ **khảo sát đến chứng nhận**',
         steps=[['scan-search', 'Khảo sát hiện trạng', 'Loại hình cảng, vị trí công việc, thiết bị, hồ sơ hiện có.'],

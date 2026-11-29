@@ -255,3 +255,4 @@ cho Ban Giám đốc cảng, danh mục khóa học để chào bán, và cơ s�
   - Kiểm tra lại trước khi đưa vào hợp đồng.
 - Nội dung: `decks/dako-cang/make_content.py` → `content.json`; dựng:
   `python build_cang.py --content decks/dako-cang/content.json --out decks/dako-cang --name DAKO-Dao-tao-an-toan-cang`.
+- Đào tạo chứng chỉ vận hành: 2 slide `equipment` liệt kê 12 thiết bị, phương tiện chuyên dùng theo thứ tự ưu tiên (đối tượng học, thời lượng sơ cấp theo TT 79/2026/TT-BGDĐT, chứng chỉ). Bản trong `decks/dako-cang/` là file người dùng đã sửa tay; slide mới được chèn bằng `decks/dako-cang/insert_slides.py` để giữ nguyên các chỉnh sửa đó.
