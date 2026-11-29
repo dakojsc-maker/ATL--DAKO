@@ -226,3 +226,32 @@ Bộ slide thuyết trình cho lãnh đạo Viện STP (`decks/vien-stp/Vien-STP
 - Nội dung: `decks/vien-stp/make_keynote.py` → `keynote.json`; dựng:
   `python build_keynote.py --content decks/vien-stp/keynote.json --out decks/vien-stp --name Vien-STP-Keynote`.
 - Ảnh thật của Viện chỉ dùng làm minh chứng (lớp đào tạo, phòng thi); giao diện điện thoại truy xuất là dữ liệu demo.
+
+## Bộ slide đào tạo an toàn cảng — DAKO
+
+`decks/dako-cang/DAKO-Dao-tao-an-toan-cang.pptx` (33 slide + 1 slide ẩn ghi nguồn ảnh) dùng cùng lúc làm căn cứ tư vấn
+cho Ban Giám đốc cảng, danh mục khóa học để chào bán, và cơ sở lập kế hoạch, báo giá, quản lý chứng nhận. Dựng bằng
+`build_cang.py` + `lib/layouts_port.py` (họ M08, biến thể logistics theo video mẫu ngành cảng).
+
+- Giao diện: nền navy (`lib/port_assets.py`), xanh và vàng theo logo DAKO, Be Vietnam Pro cỡ lớn cho trình chiếu, ảnh
+  thật khung vàng, thanh điều hướng kiểu website.
+- Điều hướng khi trình chiếu:
+  - Thanh menu (Về DAKO · Loại cảng · Chứng nhận · Liên hệ) bấm được.
+  - Trang danh mục có 5 thẻ loại cảng; bấm vào thẻ để mở trang loại cảng đó.
+  - Mỗi trang loại cảng có thẻ 1–5 để chuyển nhanh và nút "‹ Danh mục loại cảng" để quay lại.
+  - Ảnh của loại cảng được Morph phóng to từ thẻ ra trang mở đầu rồi thu thành ảnh nhỏ trên các bảng.
+- Mỗi loại cảng có:
+  - Trang mở đầu: đặc điểm, phân loại theo hoạt động, vị trí cần đào tạo, rủi ro đặc thù.
+  - Ba bảng khóa học gốc: ATVSLĐ 6 nhóm · chuyên ngành · hàng nguy hiểm, PCCC, ứng phó. Mỗi dòng gồm tên khóa, đối
+    tượng, thời lượng, giấy tờ được cấp và căn cứ pháp lý. Ký hiệu ★ là khóa DAKO tự cấp chứng nhận, ◆ là khóa phối
+    hợp với cơ sở được cấp phép.
+- Căn cứ pháp lý được rà ngày 11/2026:
+  - ATVSLĐ: NĐ 44/2016 (sửa đổi 2018, 2023); TT 06/2020, TT 36/2019.
+  - PCCC: Luật PCCC & CNCH 2024, NĐ 105/2025.
+  - Sơ cứu: TT 19/2016/TT-BYT.
+  - Hóa chất: Luật Hóa chất 2025, NĐ 25/2026.
+  - An ninh cảng biển: TT 27/2011 (sửa đổi bởi TT 03/2024).
+  - Thủy nội địa: TT 64/2024/TT-BGTVT.
+  - Kiểm tra lại trước khi đưa vào hợp đồng.
+- Nội dung: `decks/dako-cang/make_content.py` → `content.json`; dựng:
+  `python build_cang.py --content decks/dako-cang/content.json --out decks/dako-cang --name DAKO-Dao-tao-an-toan-cang`.

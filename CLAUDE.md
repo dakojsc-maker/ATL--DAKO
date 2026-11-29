@@ -64,6 +64,11 @@ Khi người dùng nói "dùng mẫu M03", "mẫu hội an", "mẫu xanh lime"�
    khối 3D Blender bay bằng Morph). Hình 3D: `tools/render3d/stp_scenes.py` (bộ công cụ `kit.py`); ví dụ
    `decks/vien-stp/keynote.json` (sinh từ `make_keynote.py`). Hình minh họa nên **dựng mới cho đúng bộ slide** (render
    3D, giao diện vẽ lại từ ảnh màn hình thật) thay vì cắt lại hình cũ trong tài liệu.
+   Bộ slide đào tạo an toàn cho doanh nghiệp cảng (họ M08, biến thể logistics): `build_cang.py` +
+   `lib/layouts_port.py` (nền navy, vàng logo DAKO, thanh điều hướng bấm được, thẻ loại cảng có liên kết, thẻ 1–5
+   và nút "‹ Danh mục loại cảng" trên mọi trang cảng, bảng khóa học là bảng gốc tự co chữ). Slide nhận `"id"` để làm
+   đích liên kết (`about`, `catalog`, `certs`, `contact`, `port1`…`port5`). Ví dụ: `decks/dako-cang/` (sinh từ
+   `make_content.py`). Tách bộ riêng cho một loại cảng: giữ slide `port`/`courses` của loại đó trong `make_content.py`.
 5. Dựng: `cd slides-template && python <builder> --content decks/<ten>/content.json --out decks/<ten> --name <Ten-File>`.
 6. Kiểm tra: `python <pptx skill>/scripts/office/validate.py <file>`, render sang ảnh (LibreOffice → PDF → PyMuPDF),
    xem từng slide, sửa chữ tràn/chồng lấn, rồi gửi file cho người dùng.
