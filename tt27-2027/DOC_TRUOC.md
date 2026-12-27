@@ -1,6 +1,11 @@
 # Bản skill in-the-atld-dako cho TT 27/2026/TT-BNV (dùng từ 01/01/2027)
 
-Bản này **chưa tải lên plugin/skill** và **chưa sửa Drive**. Anh tự tải lên sau ngày 01/01/2027.
+Bản này **chưa tải lên plugin/skill** và **chưa sửa Drive**. Anh tải lên trước hay sau 01/01/2027 đều được: khóa ký trước 01/01/2027 ra giống hệt bản hiện hành.
+
+## Mốc áp dụng (theo ngày ký)
+- **Ký trước 01/01/2027** (vd kết thúc 29/12/2026, ký 31/12/2026): làm như cũ, danh mục TT 06/2020.
+- **Học trong năm 2026, ký từ 01/01/2027** (vd kết thúc 31/12/2026, ký 04/01/2027): nội dung thẻ nhóm 3 theo TT 27; Kế hoạch có nhóm 3 và QĐ nhóm 3 có căn cứ TT 27. Không xét định kỳ, không thêm dòng xám.
+- **Ngày học đầu tiên từ 01/01/2027:** áp dụng đủ, kể cả lần đầu / định kỳ.
 
 ## Tải lên
 Plugin → In the atld dako → Tải lên phiên bản mới → chọn `in-the-atld-dako.skill`. Không giải nén file này.
